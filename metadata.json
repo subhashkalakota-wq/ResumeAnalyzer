@@ -1,0 +1,5 @@
+{
+  "name": "ResuMatch AI - Intelligent Resume Screener",
+  "description": "An AI-powered resume screening tool that evaluates resumes against job roles, provides ATS scores, and suggests improvements.",
+  "requestFramePermissions": []
+}
